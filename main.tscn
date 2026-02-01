@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dka1klfbck2ii"]
+
+[ext_resource type="Shader" uid="uid://ckllvaxwd5c1j" path="res://ra.gdshader" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://mjqfdacghj0b" path="res://background.jpg" id="2_0xm2m"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h2yge"]
+shader = ExtResource("1_0xm2m")
+shader_parameter/angulo = 45.0
+
+[node name="Main" type="Node2D" unique_id=652313892]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1967584143]
+
+[node name="rain" type="ColorRect" parent="CanvasLayer" unique_id=1532082618]
+material = SubResource("ShaderMaterial_h2yge")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Camera2D" type="Camera2D" parent="CanvasLayer" unique_id=779709806]
+position = Vector2(306, 534)
+
+[node name="background" type="Sprite2D" parent="." unique_id=1331415084]
+position = Vector2(307, 534)
+texture = ExtResource("2_0xm2m")
